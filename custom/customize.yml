@@ -1,0 +1,7 @@
+---
+# Include questions and settings for your 'template'
+
+waiver:
+    type: bool
+    default: False
+    help: Do you want to include a copyright waiver file?

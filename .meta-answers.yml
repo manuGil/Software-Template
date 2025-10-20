@@ -1,0 +1,7 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v2.1.1
+_src_path: gh:SS-NES/meta-template.git
+description: A software template for my institution
+maintainer_email: maintainer@email.com
+maintainer_info: true
+template_name: Softwae Template
